@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>gloaming</title>
+    <style>
+      :root { --accent: #ddb177; }
+      .card > h1 { color: var(--accent); margin: 0 auto 1.5rem; }
+      @media (max-width: 600px) { .card { padding: 8px; } }
+    </style>
+  </head>
+  <body>
+    <main class="card" id="app" data-variant="dawn">
+      <h1>Hello</h1>
+      <a href="https://example.com">link</a>
+    </main>
+    <script>
+      document.getElementById("app").dataset.variant = "rainbow";
+    </script>
+  </body>
+</html>

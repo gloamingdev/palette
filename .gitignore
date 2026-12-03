@@ -1,0 +1,4 @@
+__pycache__/
+.DS_Store
+preview/rust/target/
+preview/rust/Cargo.lock

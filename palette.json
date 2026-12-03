@@ -1,0 +1,1374 @@
+{
+  "name": "gloaming",
+  "upstream": {
+    "repository": "https://github.com/dekirisu/vscode-rust-themes",
+    "revision": "5d1d716ae41a58f6d5978498a21f9bbc3b6ca147"
+  },
+  "variants": {
+    "dawn": {
+      "appearance": "dark",
+      "description": "Gold accent, cyan structs and enums, blue functions, bold definitions.",
+      "ui": {
+        "bg": "#101316",
+        "bg_dark": "#0C0F11",
+        "bg_panel": "#0F1215",
+        "bg_float": "#1C2027",
+        "border": "#040506",
+        "fold": "#0C0F11",
+        "cursorline": "#121621",
+        "colorcolumn": "#1C2024",
+        "selection": "#433B2E",
+        "search": "#1A1D40",
+        "cur_search": "#5D4E3B",
+        "word": "#2A2722",
+        "word_strong": "#433B2E",
+        "match_paren": "#433B2E",
+        "menu_sel": "#564C3F",
+        "scrollbar": "#403B36",
+        "fg": "#C3C6CB",
+        "fg_dim": "#A8ADB3",
+        "fg_ui": "#7E8388",
+        "fg_bright": "#FFFFFF",
+        "fg_menu": "#9B9FA7",
+        "line_nr": "#33373C",
+        "line_nr_active": "#4E535A",
+        "whitespace": "#272B30",
+        "indent": "#1C1F23",
+        "indent_active": "#3D4248",
+        "inlay_bg": "#23262A",
+        "inlay": "#6E7277",
+        "inlay_type_bg": "#2D213F",
+        "inlay_type": "#7F4AB6",
+        "ghost": "#5F6265",
+        "code_lens": "#5C6065",
+        "accent": "#DDB177",
+        "accent2": "#4A62CD",
+        "link": "#11B7D4",
+        "error": "#E35535",
+        "warning": "#B88D00",
+        "info": "#11B7D4",
+        "hint": "#D46EC0",
+        "ok": "#00A884",
+        "diff_add": "#0E2624",
+        "diff_delete": "#2F1D1A",
+        "diff_change": "#10282E",
+        "diff_text": "#103C46",
+        "git_add": "#038A6E",
+        "git_change": "#1196AE",
+        "git_delete": "#B9482F",
+        "fg_sidebar": "#898D93",
+        "fg_inactive": "#4E535A",
+        "fg_desc": "#46494D",
+        "icon": "#757A7F",
+        "placeholder": "#53565A",
+        "input_border": "#272B30",
+        "focus": "#433B2E",
+        "button": "#6E5B43",
+        "button_hover": "#846C4D",
+        "button_secondary": "#2A2722",
+        "button_secondary_hover": "#3B342A",
+        "list_active": "#1D2128",
+        "list_inactive": "#15191E",
+        "list_hover": "#111518",
+        "list_focus": "#2A313B",
+        "hover": "#25292C",
+        "activity_active": "#1F2E70",
+        "quote": "#118AA0",
+        "rainbow1": "#DDB177",
+        "rainbow2": "#D46EC0",
+        "rainbow3": "#11B7D4",
+        "rainbow4": "#A85FF1",
+        "rainbow5": "#DDB177",
+        "rainbow6": "#67E3E7"
+      },
+      "syntax": {
+        "comment": {
+          "fg": "#5A5B5E"
+        },
+        "doc_comment": {
+          "fg": "#5A5B5E",
+          "bold": true,
+          "italic": true
+        },
+        "punct": {
+          "fg": "#5A5B5E"
+        },
+        "bracket": {
+          "fg": "#5A5B5E"
+        },
+        "namespace": {
+          "fg": "#5A5B5E",
+          "bold": true
+        },
+        "keyword": {
+          "fg": "#B39265"
+        },
+        "keyword_type": {
+          "fg": "#B39265"
+        },
+        "keyword_function": {
+          "fg": "#B39265"
+        },
+        "control": {
+          "fg": "#C45198",
+          "bold": true
+        },
+        "operator": {
+          "fg": "#B37F93",
+          "bold": true
+        },
+        "logical": {
+          "fg": "#5A5B5E"
+        },
+        "borrow": {
+          "fg": "#DF7D3C",
+          "bold": true
+        },
+        "number": {
+          "fg": "#DF7D3C"
+        },
+        "boolean": {
+          "fg": "#DF7D3C"
+        },
+        "constant": {
+          "fg": "#DF7D3C",
+          "bold": true
+        },
+        "static": {
+          "fg": "#DF7D3C",
+          "bold": true
+        },
+        "type_builtin": {
+          "fg": "#DF7D3C",
+          "bold": true
+        },
+        "lifetime": {
+          "fg": "#DF7D3C",
+          "bold": true
+        },
+        "macro": {
+          "fg": "#D8B543",
+          "bold": true
+        },
+        "type_param": {
+          "fg": "#D8B543",
+          "bold": true
+        },
+        "variable": {
+          "fg": "#B6B4B2"
+        },
+        "parameter": {
+          "fg": "#B6B4B2"
+        },
+        "property": {
+          "fg": "#B6B4B2"
+        },
+        "struct": {
+          "fg": "#00CCFF",
+          "bold": true
+        },
+        "type_alias": {
+          "fg": "#00CCFF"
+        },
+        "enum": {
+          "fg": "#3EE8EE",
+          "bold": true
+        },
+        "enum_member": {
+          "fg": "#3EE8EE"
+        },
+        "interface": {
+          "fg": "#B9D486",
+          "bold": true
+        },
+        "self": {
+          "fg": "#13ACC0",
+          "bold": true
+        },
+        "fun": {
+          "fg": "#738BF7",
+          "bold": true
+        },
+        "method": {
+          "fg": "#738BF7"
+        },
+        "async": {
+          "fg": "#00FF22",
+          "bold": true
+        },
+        "unsafe": {
+          "fg": "#FF0000",
+          "bold": true
+        },
+        "attribute": {
+          "fg": "#6D5F41",
+          "bold": true
+        },
+        "string": {
+          "fg": "#00A884"
+        },
+        "mutable": {
+          "underline": true
+        },
+        "reference": {
+          "italic": true
+        },
+        "documentation": {
+          "bold": true,
+          "italic": true
+        }
+      },
+      "terminal": [
+        "#101316",
+        "#E35535",
+        "#00A884",
+        "#DDB177",
+        "#11B7D4",
+        "#D46EC0",
+        "#DDB177",
+        "#C3C6CB",
+        "#11B7D4",
+        "#E35535",
+        "#00A884",
+        "#DDB177",
+        "#11B7D4",
+        "#D46EC0",
+        "#DDB177",
+        "#C3C6CB"
+      ]
+    },
+    "rainbow": {
+      "appearance": "dark",
+      "description": "Mint accent, separate colors for variables, fields and parameters.",
+      "ui": {
+        "bg": "#101316",
+        "bg_dark": "#0C0F11",
+        "bg_panel": "#0F1215",
+        "bg_float": "#1C2027",
+        "border": "#040506",
+        "fold": "#0C0F11",
+        "cursorline": "#121621",
+        "colorcolumn": "#1C2024",
+        "selection": "#23443D",
+        "search": "#1A1D40",
+        "cur_search": "#2C5D51",
+        "word": "#192C2A",
+        "word_strong": "#23443D",
+        "match_paren": "#23443D",
+        "menu_sel": "#2F5851",
+        "scrollbar": "#284341",
+        "fg": "#C3C6CB",
+        "fg_dim": "#A8ADB3",
+        "fg_ui": "#7E8388",
+        "fg_bright": "#FFFFFF",
+        "fg_menu": "#9B9FA7",
+        "line_nr": "#33373C",
+        "line_nr_active": "#4E535A",
+        "whitespace": "#272B30",
+        "indent": "#1C1F23",
+        "indent_active": "#3D4248",
+        "inlay_bg": "#23262A",
+        "inlay": "#6E7277",
+        "inlay_type_bg": "#2D213F",
+        "inlay_type": "#7F4AB6",
+        "ghost": "#5F6265",
+        "code_lens": "#5C6065",
+        "accent": "#5AD8B2",
+        "accent2": "#C4518A",
+        "link": "#11B7D4",
+        "error": "#E35535",
+        "warning": "#B88D00",
+        "info": "#11B7D4",
+        "hint": "#D46EC0",
+        "ok": "#00A884",
+        "diff_add": "#0E2624",
+        "diff_delete": "#2F1D1A",
+        "diff_change": "#10282E",
+        "diff_text": "#103C46",
+        "git_add": "#038A6E",
+        "git_change": "#1196AE",
+        "git_delete": "#B9482F",
+        "fg_sidebar": "#898D93",
+        "fg_inactive": "#4E535A",
+        "fg_desc": "#46494D",
+        "icon": "#757A7F",
+        "placeholder": "#53565A",
+        "input_border": "#272B30",
+        "focus": "#23443D",
+        "button": "#326D5E",
+        "button_hover": "#3A826E",
+        "button_secondary": "#192C2A",
+        "button_secondary_hover": "#1F3C36",
+        "list_active": "#1D2128",
+        "list_inactive": "#15191E",
+        "list_hover": "#111518",
+        "list_focus": "#2A313B",
+        "hover": "#25292C",
+        "activity_active": "#4E2132",
+        "quote": "#118AA0",
+        "rainbow1": "#5AD8B2",
+        "rainbow2": "#D46EC0",
+        "rainbow3": "#11B7D4",
+        "rainbow4": "#A85FF1",
+        "rainbow5": "#5AD8B2",
+        "rainbow6": "#67E3E7"
+      },
+      "syntax": {
+        "comment": {
+          "fg": "#5A5B5E"
+        },
+        "doc_comment": {
+          "fg": "#5A5B5E",
+          "bold": true,
+          "italic": true
+        },
+        "punct": {
+          "fg": "#5A5B5E"
+        },
+        "bracket": {
+          "fg": "#5A5B5E"
+        },
+        "namespace": {
+          "fg": "#C3C6CB"
+        },
+        "keyword": {
+          "fg": "#1DC9C0"
+        },
+        "keyword_type": {
+          "fg": "#1DC9C0"
+        },
+        "keyword_function": {
+          "fg": "#1DC9C0"
+        },
+        "control": {
+          "fg": "#1DC9C0"
+        },
+        "operator": {
+          "fg": "#DA8BA9",
+          "bold": true
+        },
+        "logical": {
+          "fg": "#5A5B5E"
+        },
+        "borrow": {
+          "fg": "#DF7D3C",
+          "bold": true
+        },
+        "number": {
+          "fg": "#DF7D3C"
+        },
+        "boolean": {
+          "fg": "#DF7D3C"
+        },
+        "constant": {
+          "fg": "#DF7D3C",
+          "bold": true
+        },
+        "static": {
+          "fg": "#DF7D3C",
+          "bold": true
+        },
+        "type_builtin": {
+          "fg": "#DF7D3C",
+          "bold": true
+        },
+        "lifetime": {
+          "fg": "#DF7D3C",
+          "bold": true
+        },
+        "macro": {
+          "fg": "#D4BB4A",
+          "bold": true
+        },
+        "type_param": {
+          "fg": "#D4BB4A",
+          "bold": true
+        },
+        "variable": {
+          "fg": "#659FF7"
+        },
+        "parameter": {
+          "fg": "#C7455B"
+        },
+        "property": {
+          "fg": "#C745C0"
+        },
+        "struct": {
+          "fg": "#9E6FDB",
+          "bold": true
+        },
+        "type_alias": {
+          "fg": "#9E6FDB"
+        },
+        "enum": {
+          "fg": "#D44BC9",
+          "bold": true
+        },
+        "enum_member": {
+          "fg": "#D44BC9"
+        },
+        "interface": {
+          "fg": "#73CBEE",
+          "bold": true
+        },
+        "self": {
+          "fg": "#D376DB",
+          "bold": true
+        },
+        "fun": {
+          "fg": "#48CF6A",
+          "bold": true
+        },
+        "method": {
+          "fg": "#48CF6A"
+        },
+        "async": {
+          "fg": "#D4BB4A",
+          "bold": true
+        },
+        "unsafe": {
+          "fg": "#FF0000",
+          "bold": true
+        },
+        "attribute": {
+          "fg": "#6D5F41",
+          "bold": true
+        },
+        "string": {
+          "fg": "#00A884"
+        },
+        "mutable": {
+          "underline": true
+        },
+        "reference": {
+          "italic": true
+        },
+        "documentation": {
+          "bold": true,
+          "italic": true
+        }
+      },
+      "terminal": [
+        "#101316",
+        "#E35535",
+        "#00A884",
+        "#5AD8B2",
+        "#11B7D4",
+        "#D46EC0",
+        "#5AD8B2",
+        "#C3C6CB",
+        "#11B7D4",
+        "#E35535",
+        "#00A884",
+        "#5AD8B2",
+        "#11B7D4",
+        "#D46EC0",
+        "#5AD8B2",
+        "#C3C6CB"
+      ]
+    },
+    "entropy": {
+      "appearance": "dark",
+      "description": "Sky-blue accent and keywords, pink brackets, red types, italic functions, no bold.",
+      "ui": {
+        "bg": "#101316",
+        "bg_dark": "#0C0F11",
+        "bg_panel": "#0F1215",
+        "bg_float": "#1C2027",
+        "border": "#040506",
+        "fold": "#0C0F11",
+        "cursorline": "#121621",
+        "colorcolumn": "#1C2024",
+        "selection": "#1A3E4E",
+        "search": "#1A1D40",
+        "cur_search": "#1F546B",
+        "word": "#152932",
+        "word_strong": "#1A3E4E",
+        "match_paren": "#1A3E4E",
+        "menu_sel": "#245066",
+        "scrollbar": "#213E4E",
+        "fg": "#C3C6CB",
+        "fg_dim": "#A8ADB3",
+        "fg_ui": "#7E8388",
+        "fg_bright": "#FFFFFF",
+        "fg_menu": "#9B9FA7",
+        "line_nr": "#33373C",
+        "line_nr_active": "#4E535A",
+        "whitespace": "#272B30",
+        "indent": "#1C1F23",
+        "indent_active": "#3D4248",
+        "inlay_bg": "#23262A",
+        "inlay": "#6E7277",
+        "inlay_type_bg": "#2D213F",
+        "inlay_type": "#7F4AB6",
+        "ghost": "#5F6265",
+        "code_lens": "#5C6065",
+        "accent": "#37C0F7",
+        "accent2": "#C73A58",
+        "link": "#11B7D4",
+        "error": "#E35535",
+        "warning": "#B88D00",
+        "info": "#11B7D4",
+        "hint": "#D46EC0",
+        "ok": "#00A884",
+        "diff_add": "#0E2624",
+        "diff_delete": "#2F1D1A",
+        "diff_change": "#10282E",
+        "diff_text": "#103C46",
+        "git_add": "#038A6E",
+        "git_change": "#1196AE",
+        "git_delete": "#B9482F",
+        "fg_sidebar": "#898D93",
+        "fg_inactive": "#4E535A",
+        "fg_desc": "#46494D",
+        "icon": "#757A7F",
+        "placeholder": "#53565A",
+        "input_border": "#272B30",
+        "focus": "#1A3E4E",
+        "button": "#22627D",
+        "button_hover": "#267595",
+        "button_secondary": "#152932",
+        "button_secondary_hover": "#183745",
+        "list_active": "#1D2128",
+        "list_inactive": "#15191E",
+        "list_hover": "#111518",
+        "list_focus": "#2A313B",
+        "hover": "#25292C",
+        "activity_active": "#1C1A24",
+        "quote": "#118AA0",
+        "rainbow1": "#37C0F7",
+        "rainbow2": "#D46EC0",
+        "rainbow3": "#11B7D4",
+        "rainbow4": "#A85FF1",
+        "rainbow5": "#37C0F7",
+        "rainbow6": "#67E3E7"
+      },
+      "syntax": {
+        "comment": {
+          "fg": "#5A5B5E"
+        },
+        "doc_comment": {
+          "fg": "#5A5B5E",
+          "italic": true
+        },
+        "punct": {
+          "fg": "#5A5B5E"
+        },
+        "bracket": {
+          "fg": "#D867C0"
+        },
+        "namespace": {
+          "fg": "#B0BCCA"
+        },
+        "keyword": {
+          "fg": "#37C0F7"
+        },
+        "keyword_type": {
+          "fg": "#C73A58"
+        },
+        "keyword_function": {
+          "fg": "#13CE9F",
+          "italic": true
+        },
+        "control": {
+          "fg": "#D867C0"
+        },
+        "operator": {
+          "fg": "#D867C0"
+        },
+        "logical": {
+          "fg": "#5A5B5E"
+        },
+        "borrow": {
+          "fg": "#B887A5"
+        },
+        "number": {
+          "fg": "#DF7D3C"
+        },
+        "boolean": {
+          "fg": "#DF7D3C"
+        },
+        "constant": {
+          "fg": "#DF7D3C"
+        },
+        "static": {
+          "fg": "#DF7D3C"
+        },
+        "type_builtin": {
+          "fg": "#DF7D3C"
+        },
+        "lifetime": {
+          "fg": "#B887A5"
+        },
+        "macro": {
+          "fg": "#F3BE4A",
+          "italic": true
+        },
+        "type_param": {
+          "fg": "#F3BE4A"
+        },
+        "variable": {
+          "fg": "#7E87D8"
+        },
+        "parameter": {
+          "fg": "#7E87D8"
+        },
+        "property": {
+          "fg": "#7E87D8"
+        },
+        "struct": {
+          "fg": "#C73A58"
+        },
+        "type_alias": {
+          "fg": "#C73A58"
+        },
+        "enum": {
+          "fg": "#C73A58"
+        },
+        "enum_member": {
+          "fg": "#C73A58"
+        },
+        "interface": {
+          "fg": "#C73A58"
+        },
+        "self": {
+          "fg": "#E067BC",
+          "italic": true
+        },
+        "fun": {
+          "fg": "#13CE9F",
+          "italic": true
+        },
+        "method": {
+          "fg": "#13CE9F",
+          "italic": true
+        },
+        "async": {
+          "fg": "#F3BE4A",
+          "italic": true
+        },
+        "unsafe": {
+          "fg": "#FF0000",
+          "italic": true
+        },
+        "attribute": {
+          "fg": "#6D5F41"
+        },
+        "string": {
+          "fg": "#00A884"
+        },
+        "mutable": {
+          "underline": true
+        },
+        "reference": {
+          "italic": true
+        },
+        "documentation": {
+          "italic": true
+        }
+      },
+      "terminal": [
+        "#101316",
+        "#E35535",
+        "#00A884",
+        "#37C0F7",
+        "#11B7D4",
+        "#D46EC0",
+        "#37C0F7",
+        "#C3C6CB",
+        "#11B7D4",
+        "#E35535",
+        "#00A884",
+        "#37C0F7",
+        "#11B7D4",
+        "#D46EC0",
+        "#37C0F7",
+        "#C3C6CB"
+      ]
+    },
+    "dawn-light": {
+      "appearance": "light",
+      "description": "Dawn for light backgrounds, derived by tools/light.py.",
+      "derived_from": "dawn",
+      "ui": {
+        "bg": "#F3F7FC",
+        "bg_dark": "#EDF1F6",
+        "bg_panel": "#F1F6FA",
+        "bg_float": "#FFFFFF",
+        "fold": "#EDF1F6",
+        "border": "#DBE0E4",
+        "cursorline": "#EDF2FF",
+        "colorcolumn": "#E3E9F0",
+        "selection": "#D7CBB8",
+        "search": "#E0E5FF",
+        "cur_search": "#CBB69C",
+        "word": "#E5E0D8",
+        "word_strong": "#D7CBB8",
+        "match_paren": "#D7CBB8",
+        "menu_sel": "#DFD0BE",
+        "scrollbar": "#E9E1DA",
+        "whitespace": "#D8DEE6",
+        "indent": "#E5EAF1",
+        "indent_active": "#C1C8D1",
+        "inlay_bg": "#DEE3E9",
+        "inlay_type_bg": "#E6D8FF",
+        "diff_add": "#CDEFEB",
+        "diff_delete": "#FCDED8",
+        "diff_change": "#C8EBF4",
+        "diff_text": "#A6DDEC",
+        "input_border": "#D8DEE6",
+        "focus": "#D7CBB8",
+        "button": "#C3A98A",
+        "button_hover": "#B89A72",
+        "button_secondary": "#E5E0D8",
+        "button_secondary_hover": "#DCD1C2",
+        "list_active": "#D6DDE9",
+        "list_inactive": "#DFE6EF",
+        "list_hover": "#E4EBF0",
+        "list_focus": "#E4EFFF",
+        "hover": "#D0D6DB",
+        "activity_active": "#B2C6FF",
+        "accent2": "#4A62CD",
+        "fg": "#3D3F44",
+        "fg_dim": "#5B6067",
+        "fg_ui": "#7E8389",
+        "fg_bright": "#3E3D3D",
+        "fg_menu": "#797D86",
+        "line_nr": "#C2C7CF",
+        "line_nr_active": "#A9AFB9",
+        "inlay": "#81858B",
+        "inlay_type": "#AA6CED",
+        "ghost": "#A2A5A9",
+        "code_lens": "#A1A7AD",
+        "accent": "#704800",
+        "link": "#006D80",
+        "error": "#EF481F",
+        "warning": "#997400",
+        "info": "#006D80",
+        "hint": "#BF4BAB",
+        "ok": "#00876A",
+        "git_add": "#00A282",
+        "git_change": "#008FA6",
+        "git_delete": "#F87051",
+        "fg_sidebar": "#757980",
+        "fg_inactive": "#A2A8B2",
+        "fg_desc": "#B1B5BB",
+        "icon": "#8D9399",
+        "placeholder": "#AAADB3",
+        "quote": "#0099B3",
+        "rainbow1": "#704800",
+        "rainbow2": "#BF4BAB",
+        "rainbow3": "#006D80",
+        "rainbow4": "#B05DFF",
+        "rainbow5": "#704800",
+        "rainbow6": "#004346"
+      },
+      "syntax": {
+        "comment": {
+          "fg": "#A8A9AD"
+        },
+        "doc_comment": {
+          "fg": "#A8A9AD",
+          "bold": true,
+          "italic": true
+        },
+        "punct": {
+          "fg": "#A8A9AD"
+        },
+        "bracket": {
+          "fg": "#A8A9AD"
+        },
+        "namespace": {
+          "fg": "#A8A9AD",
+          "bold": true
+        },
+        "keyword": {
+          "fg": "#94703C"
+        },
+        "keyword_type": {
+          "fg": "#94703C"
+        },
+        "keyword_function": {
+          "fg": "#94703C"
+        },
+        "control": {
+          "fg": "#E35BB0",
+          "bold": true
+        },
+        "operator": {
+          "fg": "#A96E86",
+          "bold": true
+        },
+        "logical": {
+          "fg": "#A8A9AD"
+        },
+        "borrow": {
+          "fg": "#BC5900",
+          "bold": true
+        },
+        "number": {
+          "fg": "#BC5900"
+        },
+        "boolean": {
+          "fg": "#BC5900"
+        },
+        "constant": {
+          "fg": "#BC5900",
+          "bold": true
+        },
+        "static": {
+          "fg": "#BC5900",
+          "bold": true
+        },
+        "type_builtin": {
+          "fg": "#BC5900",
+          "bold": true
+        },
+        "lifetime": {
+          "fg": "#BC5900",
+          "bold": true
+        },
+        "macro": {
+          "fg": "#634E00",
+          "bold": true
+        },
+        "type_param": {
+          "fg": "#634E00",
+          "bold": true
+        },
+        "variable": {
+          "fg": "#595654"
+        },
+        "parameter": {
+          "fg": "#595654"
+        },
+        "property": {
+          "fg": "#595654"
+        },
+        "struct": {
+          "fg": "#005067",
+          "bold": true
+        },
+        "type_alias": {
+          "fg": "#005067"
+        },
+        "enum": {
+          "fg": "#004346",
+          "bold": true
+        },
+        "enum_member": {
+          "fg": "#004346"
+        },
+        "interface": {
+          "fg": "#324200",
+          "bold": true
+        },
+        "self": {
+          "fg": "#007A8A",
+          "bold": true
+        },
+        "fun": {
+          "fg": "#5A6FEA",
+          "bold": true
+        },
+        "method": {
+          "fg": "#5A6FEA"
+        },
+        "async": {
+          "fg": "#004603",
+          "bold": true
+        },
+        "unsafe": {
+          "fg": "#FF2319",
+          "bold": true
+        },
+        "attribute": {
+          "fg": "#B5A37E",
+          "bold": true
+        },
+        "string": {
+          "fg": "#00876A"
+        },
+        "mutable": {
+          "underline": true
+        },
+        "reference": {
+          "italic": true
+        },
+        "documentation": {
+          "bold": true,
+          "italic": true
+        }
+      },
+      "terminal": [
+        "#3D3F44",
+        "#EB441A",
+        "#00876A",
+        "#704800",
+        "#006D80",
+        "#BF4BAB",
+        "#704800",
+        "#7E8389",
+        "#006D80",
+        "#EB441A",
+        "#00876A",
+        "#704800",
+        "#006D80",
+        "#BF4BAB",
+        "#704800",
+        "#EDF1F6"
+      ]
+    },
+    "rainbow-light": {
+      "appearance": "light",
+      "description": "Rainbow for light backgrounds, derived by tools/light.py.",
+      "derived_from": "rainbow",
+      "ui": {
+        "bg": "#F3F7FC",
+        "bg_dark": "#EDF1F6",
+        "bg_panel": "#F1F6FA",
+        "bg_float": "#FFFFFF",
+        "fold": "#EDF1F6",
+        "border": "#DBE0E4",
+        "cursorline": "#EDF2FF",
+        "colorcolumn": "#E3E9F0",
+        "selection": "#AAD7CC",
+        "search": "#E0E5FF",
+        "cur_search": "#89C7B6",
+        "word": "#CBE7E3",
+        "word_strong": "#AAD7CC",
+        "match_paren": "#AAD7CC",
+        "menu_sel": "#A8DED4",
+        "scrollbar": "#C5EBE7",
+        "whitespace": "#D8DEE6",
+        "indent": "#E5EAF1",
+        "indent_active": "#C1C8D1",
+        "inlay_bg": "#DEE3E9",
+        "inlay_type_bg": "#E6D8FF",
+        "diff_add": "#CDEFEB",
+        "diff_delete": "#FCDED8",
+        "diff_change": "#C8EBF4",
+        "diff_text": "#A6DDEC",
+        "input_border": "#D8DEE6",
+        "focus": "#AAD7CC",
+        "button": "#74BDA9",
+        "button_hover": "#57B197",
+        "button_secondary": "#CBE7E3",
+        "button_secondary_hover": "#B4DDD3",
+        "list_active": "#D6DDE9",
+        "list_inactive": "#DFE6EF",
+        "list_hover": "#E4EBF0",
+        "list_focus": "#E4EFFF",
+        "hover": "#D0D6DB",
+        "activity_active": "#FAB5CB",
+        "accent2": "#C4518A",
+        "fg": "#3D3F44",
+        "fg_dim": "#5B6067",
+        "fg_ui": "#7E8389",
+        "fg_bright": "#3E3D3D",
+        "fg_menu": "#797D86",
+        "line_nr": "#C2C7CF",
+        "line_nr_active": "#A9AFB9",
+        "inlay": "#81858B",
+        "inlay_type": "#AA6CED",
+        "ghost": "#A2A5A9",
+        "code_lens": "#A1A7AD",
+        "accent": "#004B3A",
+        "link": "#006D80",
+        "error": "#EF481F",
+        "warning": "#997400",
+        "info": "#006D80",
+        "hint": "#BF4BAB",
+        "ok": "#00876A",
+        "git_add": "#00A282",
+        "git_change": "#008FA6",
+        "git_delete": "#F87051",
+        "fg_sidebar": "#757980",
+        "fg_inactive": "#A2A8B2",
+        "fg_desc": "#B1B5BB",
+        "icon": "#8D9399",
+        "placeholder": "#AAADB3",
+        "quote": "#0099B3",
+        "rainbow1": "#004B3A",
+        "rainbow2": "#BF4BAB",
+        "rainbow3": "#006D80",
+        "rainbow4": "#B05DFF",
+        "rainbow5": "#004B3A",
+        "rainbow6": "#004346"
+      },
+      "syntax": {
+        "comment": {
+          "fg": "#A8A9AD"
+        },
+        "doc_comment": {
+          "fg": "#A8A9AD",
+          "bold": true,
+          "italic": true
+        },
+        "punct": {
+          "fg": "#A8A9AD"
+        },
+        "bracket": {
+          "fg": "#A8A9AD"
+        },
+        "namespace": {
+          "fg": "#3D3F44"
+        },
+        "keyword": {
+          "fg": "#005E5A"
+        },
+        "keyword_type": {
+          "fg": "#005E5A"
+        },
+        "keyword_function": {
+          "fg": "#005E5A"
+        },
+        "control": {
+          "fg": "#005E5A"
+        },
+        "operator": {
+          "fg": "#A34E71",
+          "bold": true
+        },
+        "logical": {
+          "fg": "#A8A9AD"
+        },
+        "borrow": {
+          "fg": "#BC5900",
+          "bold": true
+        },
+        "number": {
+          "fg": "#BC5900"
+        },
+        "boolean": {
+          "fg": "#BC5900"
+        },
+        "constant": {
+          "fg": "#BC5900",
+          "bold": true
+        },
+        "static": {
+          "fg": "#BC5900",
+          "bold": true
+        },
+        "type_builtin": {
+          "fg": "#BC5900",
+          "bold": true
+        },
+        "lifetime": {
+          "fg": "#BC5900",
+          "bold": true
+        },
+        "macro": {
+          "fg": "#5A4C00",
+          "bold": true
+        },
+        "type_param": {
+          "fg": "#5A4C00",
+          "bold": true
+        },
+        "variable": {
+          "fg": "#2A6CCD"
+        },
+        "parameter": {
+          "fg": "#F95E77"
+        },
+        "property": {
+          "fg": "#E348DC"
+        },
+        "struct": {
+          "fg": "#A36AE8",
+          "bold": true
+        },
+        "type_alias": {
+          "fg": "#A36AE8"
+        },
+        "enum": {
+          "fg": "#DE38D2",
+          "bold": true
+        },
+        "enum_member": {
+          "fg": "#DE38D2"
+        },
+        "interface": {
+          "fg": "#004C63",
+          "bold": true
+        },
+        "self": {
+          "fg": "#B044BA",
+          "bold": true
+        },
+        "fun": {
+          "fg": "#005F24",
+          "bold": true
+        },
+        "method": {
+          "fg": "#005F24"
+        },
+        "async": {
+          "fg": "#5A4C00",
+          "bold": true
+        },
+        "unsafe": {
+          "fg": "#FF2319",
+          "bold": true
+        },
+        "attribute": {
+          "fg": "#B5A37E",
+          "bold": true
+        },
+        "string": {
+          "fg": "#00876A"
+        },
+        "mutable": {
+          "underline": true
+        },
+        "reference": {
+          "italic": true
+        },
+        "documentation": {
+          "bold": true,
+          "italic": true
+        }
+      },
+      "terminal": [
+        "#3D3F44",
+        "#EB441A",
+        "#00876A",
+        "#004B3A",
+        "#006D80",
+        "#BF4BAB",
+        "#004B3A",
+        "#7E8389",
+        "#006D80",
+        "#EB441A",
+        "#00876A",
+        "#004B3A",
+        "#006D80",
+        "#BF4BAB",
+        "#004B3A",
+        "#EDF1F6"
+      ]
+    },
+    "entropy-light": {
+      "appearance": "light",
+      "description": "Entropy for light backgrounds, derived by tools/light.py.",
+      "derived_from": "entropy",
+      "ui": {
+        "bg": "#F3F7FC",
+        "bg_dark": "#EDF1F6",
+        "bg_panel": "#F1F6FA",
+        "bg_float": "#FFFFFF",
+        "fold": "#EDF1F6",
+        "border": "#DBE0E4",
+        "cursorline": "#EDF2FF",
+        "colorcolumn": "#E3E9F0",
+        "selection": "#A7D7EF",
+        "search": "#E0E5FF",
+        "cur_search": "#85C7E7",
+        "word": "#CAE7F6",
+        "word_strong": "#A7D7EF",
+        "match_paren": "#A7D7EF",
+        "menu_sel": "#A5DFFE",
+        "scrollbar": "#C8EBFF",
+        "whitespace": "#D8DEE6",
+        "indent": "#E5EAF1",
+        "indent_active": "#C1C8D1",
+        "inlay_bg": "#DEE3E9",
+        "inlay_type_bg": "#E6D8FF",
+        "diff_add": "#CDEFEB",
+        "diff_delete": "#FCDED8",
+        "diff_change": "#C8EBF4",
+        "diff_text": "#A6DDEC",
+        "input_border": "#D8DEE6",
+        "focus": "#A7D7EF",
+        "button": "#70BDE1",
+        "button_hover": "#50B0D9",
+        "button_secondary": "#CAE7F6",
+        "button_secondary_hover": "#B2DDF2",
+        "list_active": "#D6DDE9",
+        "list_inactive": "#DFE6EF",
+        "list_hover": "#E4EBF0",
+        "list_focus": "#E4EFFF",
+        "hover": "#D0D6DB",
+        "activity_active": "#E2DFF1",
+        "accent2": "#C73A58",
+        "fg": "#3D3F44",
+        "fg_dim": "#5B6067",
+        "fg_ui": "#7E8389",
+        "fg_bright": "#3E3D3D",
+        "fg_menu": "#797D86",
+        "line_nr": "#C2C7CF",
+        "line_nr_active": "#A9AFB9",
+        "inlay": "#81858B",
+        "inlay_type": "#AA6CED",
+        "ghost": "#A2A5A9",
+        "code_lens": "#A1A7AD",
+        "accent": "#005C7C",
+        "link": "#006D80",
+        "error": "#EF481F",
+        "warning": "#997400",
+        "info": "#006D80",
+        "hint": "#BF4BAB",
+        "ok": "#00876A",
+        "git_add": "#00A282",
+        "git_change": "#008FA6",
+        "git_delete": "#F87051",
+        "fg_sidebar": "#757980",
+        "fg_inactive": "#A2A8B2",
+        "fg_desc": "#B1B5BB",
+        "icon": "#8D9399",
+        "placeholder": "#AAADB3",
+        "quote": "#0099B3",
+        "rainbow1": "#005C7C",
+        "rainbow2": "#BF4BAB",
+        "rainbow3": "#006D80",
+        "rainbow4": "#B05DFF",
+        "rainbow5": "#005C7C",
+        "rainbow6": "#004346"
+      },
+      "syntax": {
+        "comment": {
+          "fg": "#A8A9AD"
+        },
+        "doc_comment": {
+          "fg": "#A8A9AD",
+          "italic": true
+        },
+        "punct": {
+          "fg": "#A8A9AD"
+        },
+        "bracket": {
+          "fg": "#C844AF"
+        },
+        "namespace": {
+          "fg": "#444F5D"
+        },
+        "keyword": {
+          "fg": "#005C7C"
+        },
+        "keyword_type": {
+          "fg": "#FF5E7C"
+        },
+        "keyword_function": {
+          "fg": "#005D46",
+          "italic": true
+        },
+        "control": {
+          "fg": "#C844AF"
+        },
+        "operator": {
+          "fg": "#C844AF"
+        },
+        "logical": {
+          "fg": "#A8A9AD"
+        },
+        "borrow": {
+          "fg": "#9D6789"
+        },
+        "number": {
+          "fg": "#BC5900"
+        },
+        "boolean": {
+          "fg": "#BC5900"
+        },
+        "constant": {
+          "fg": "#BC5900"
+        },
+        "static": {
+          "fg": "#BC5900"
+        },
+        "type_builtin": {
+          "fg": "#BC5900"
+        },
+        "lifetime": {
+          "fg": "#9D6789"
+        },
+        "macro": {
+          "fg": "#523A00",
+          "italic": true
+        },
+        "type_param": {
+          "fg": "#523A00"
+        },
+        "variable": {
+          "fg": "#6F78D4"
+        },
+        "parameter": {
+          "fg": "#6F78D4"
+        },
+        "property": {
+          "fg": "#6F78D4"
+        },
+        "struct": {
+          "fg": "#FF5E7C"
+        },
+        "type_alias": {
+          "fg": "#FF5E7C"
+        },
+        "enum": {
+          "fg": "#FF5E7C"
+        },
+        "enum_member": {
+          "fg": "#FF5E7C"
+        },
+        "interface": {
+          "fg": "#FF5E7C"
+        },
+        "self": {
+          "fg": "#CA3DA5",
+          "italic": true
+        },
+        "fun": {
+          "fg": "#005D46",
+          "italic": true
+        },
+        "method": {
+          "fg": "#005D46",
+          "italic": true
+        },
+        "async": {
+          "fg": "#523A00",
+          "italic": true
+        },
+        "unsafe": {
+          "fg": "#FF2319",
+          "italic": true
+        },
+        "attribute": {
+          "fg": "#B5A37E"
+        },
+        "string": {
+          "fg": "#00876A"
+        },
+        "mutable": {
+          "underline": true
+        },
+        "reference": {
+          "italic": true
+        },
+        "documentation": {
+          "italic": true
+        }
+      },
+      "terminal": [
+        "#3D3F44",
+        "#EB441A",
+        "#00876A",
+        "#005C7C",
+        "#006D80",
+        "#BF4BAB",
+        "#005C7C",
+        "#7E8389",
+        "#006D80",
+        "#EB441A",
+        "#00876A",
+        "#005C7C",
+        "#006D80",
+        "#BF4BAB",
+        "#005C7C",
+        "#EDF1F6"
+      ]
+    }
+  }
+}
